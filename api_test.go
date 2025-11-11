@@ -5,7 +5,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/jmespath/go-jmespath/internal/testify/assert"
+	"github.com/krakend/go-jmespath/internal/testify/assert"
 )
 
 func TestValidUncompiledExpressionSearches(t *testing.T) {
