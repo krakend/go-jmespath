@@ -1,6 +1,8 @@
 # go-jmespath - A JMESPath implementation in Go
 
-[![Build Status](https://img.shields.io/travis/jmespath/go-jmespath.svg)](https://travis-ci.org/jmespath/go-jmespath)
+[![Go Reference](https://pkg.go.dev/badge/github.com/krakend/go-jmespath.svg)](https://pkg.go.dev/github.com/krakend/go-jmespath)
+
+KrakenD's fork of [jmespath/go-jmespath](https://github.com/jmespath/go-jmespath) with fixes for `json.Number` values.
 
 
 
